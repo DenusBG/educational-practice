@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DailySpark - Трекер Звичок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DailySpark ✨</h1>
+            <p class="subtitle">Твій щоденний імпульс до кращої версії себе</p>
+            
+            <nav class="tabs">
+                <button class="tab-btn active" data-tab="home">🏠 Головна</button>
+                <button class="tab-btn" data-tab="stats">📊 Статистика</button>
+            </nav>
+        </header>
+
+        <main>
+            <div id="home" class="tab-content active">
+                <div class="add-habit-form">
+                    <input type="text" id="habit-input" placeholder="Назва звички...">
+                    <select id="habit-type">
+                        <option value="good">Корисна 📈</option>
+                        <option value="bad">Позбутися 🚫</option>
+                    </select>
+                    <input type="number" id="habit-days" placeholder="Скільки днів?" min="1" max="365" value="21">
+                    <button id="add-btn">Додати</button>
+                </div>
+                <div id="habits-list"></div>
+            </div>
+
+            <div id="stats" class="tab-content">
+                <div class="stats-container">
+                    <h2>Твій загальний прогрес</h2>
+                    
+                    <div class="circular-progress" id="circular-progress">
+                        <div class="inner-circle" id="progress-value">0%</div>
+                    </div>
+                    
+                    <p class="stats-text" id="stats-text">Виконано 0 з 0 цілей</p>
+                    <p class="stats-motivation">Пам'ятай: для корисних звичок відмітка означає <b>"Зроблено"</b>, а для шкідливих — <b>"Утримався"</b>!</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
